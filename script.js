@@ -2,9 +2,9 @@
    Portfolio starter – edit the CONFIG block below first!
    ===================================================== */
 const CONFIG = {
-  name: "Fayola",
-  username: "fayolaherianto-stack", GitHub username
-  repo: "bluehour-website.github.io", 
+  name: "Fayola Herianto",
+  username: "fayolaherianto-stack",
+  repo: "bluehour-website.github.io",
   bio: "I am a Web Design Fundamentals student. This site is written in plain HTML, CSS and JavaScript, and it is hosted for free on GitHub Pages.",
   skills: ["HTML5", "CSS3", "Flexbox", "CSS Grid", "JavaScript", "Git & GitHub", "Responsive design"],
   projects: [
